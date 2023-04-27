@@ -12,3 +12,6 @@ The below codes are used the get and set parameters for your device.
 | 1088        | 04 | Heating / Cooling - Cooling  |
 | 2263        | 00BE | Cooling Fixed value - 19 °C |
 | 2263        | 00C8 | Cooling Fixed value - 20 °C |
+
+### Note for commands table
+Temperatures are parsed in 4 digits hexadecimal values.
