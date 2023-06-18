@@ -17,3 +17,5 @@ The below codes are used the get and set parameters for your device.
 Temperatures are parsed in 4 digits hexadecimal values and the temperature is always x10. 
 So 45 degrees Celsius is 450, Converted to 4 digits hex = "01C2".
 
+This tool can help to convert values: https://www.rapidtables.com/convert/number/decimal-to-hex.html
+
