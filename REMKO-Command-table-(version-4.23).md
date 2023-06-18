@@ -13,5 +13,7 @@ The below codes are used the get and set parameters for your device.
 | 2263        | 00BE | Cooling Fixed value - 19 °C |
 | 2263        | 00C8 | Cooling Fixed value - 20 °C |
 
-### Note for commands table
-Temperatures are parsed in 4 digits hexadecimal values.
+### Note for temperatures commands
+Temperatures are parsed in 4 digits hexadecimal values and the temperature is always x10. 
+So 45 degrees Celsius is 450, Converted to 4 digits hex = "01C2".
+
