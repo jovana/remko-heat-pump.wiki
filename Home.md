@@ -6,8 +6,8 @@ Welcome to the REMKO Heatpump wiki!
 
 2. Add to your configuration.yaml the below line:
 ```
-remko_heatpump:
-  # Make sure you have a line break if this is the last line in your configuration.yaml.
+sensor:
+  - platform: remko_heatpump
 ```
 
 3. Add the IP address or hostname from the interface into const.py.
